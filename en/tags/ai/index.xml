@@ -1,4 +1,122 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>AI | Daniel Arbeláez Álvarez</title><link>https://portfolio.sprintjudicial.com/en/tags/ai/</link><atom:link href="https://portfolio.sprintjudicial.com/en/tags/ai/index.xml" rel="self" type="application/rss+xml"/><description>AI</description><generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Thu, 12 Nov 2026 00:00:00 +0000</lastBuildDate><image><url>https://portfolio.sprintjudicial.com/media/icon_hu7729264130191091259.png</url><title>AI</title><link>https://portfolio.sprintjudicial.com/en/tags/ai/</link></image><item><title>Popular Río Bogotá at the forum on the Bogotá River case</title><link>https://portfolio.sprintjudicial.com/en/event/conversatorio-rio-bogota-2026/</link><pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate><guid>https://portfolio.sprintjudicial.com/en/event/conversatorio-rio-bogota-2026/</guid><description/></item><item><title>Rulings you can see, decisions you can understand</title><link>https://portfolio.sprintjudicial.com/en/event/encuentro-proteccion-ninez-2026/</link><pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate><guid>https://portfolio.sprintjudicial.com/en/event/encuentro-proteccion-ninez-2026/</guid><description/></item><item><title>From court-office problems to AI solutions</title><link>https://portfolio.sprintjudicial.com/en/event/taller-asojudiciales-2026/</link><pubDate>Fri, 02 Oct 2026 00:00:00 +0000</pubDate><guid>https://portfolio.sprintjudicial.com/en/event/taller-asojudiciales-2026/</guid><description/></item><item><title>FocusCoach DISC</title><link>https://portfolio.sprintjudicial.com/en/project/focuscoach/</link><pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate><guid>https://portfolio.sprintjudicial.com/en/project/focuscoach/</guid><description>&lt;table>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>AI | Daniel Arbeláez Álvarez</title><link>https://portfolio.sprintjudicial.com/en/tags/ai/</link><atom:link href="https://portfolio.sprintjudicial.com/en/tags/ai/index.xml" rel="self" type="application/rss+xml"/><description>AI</description><generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Thu, 12 Nov 2026 00:00:00 +0000</lastBuildDate><image><url>https://portfolio.sprintjudicial.com/media/icon_hu7729264130191091259.png</url><title>AI</title><link>https://portfolio.sprintjudicial.com/en/tags/ai/</link></image><item><title>Popular Río Bogotá at the forum on the Bogotá River case</title><link>https://portfolio.sprintjudicial.com/en/event/conversatorio-rio-bogota-2026/</link><pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate><guid>https://portfolio.sprintjudicial.com/en/event/conversatorio-rio-bogota-2026/</guid><description/></item><item><title>Rulings you can see, decisions you can understand</title><link>https://portfolio.sprintjudicial.com/en/event/encuentro-proteccion-ninez-2026/</link><pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate><guid>https://portfolio.sprintjudicial.com/en/event/encuentro-proteccion-ninez-2026/</guid><description/></item><item><title>Popular Río Bogotá (prototype)</title><link>https://portfolio.sprintjudicial.com/en/project/popular-rio-bogota/</link><pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate><guid>https://portfolio.sprintjudicial.com/en/project/popular-rio-bogota/</guid><description>&lt;table>
+&lt;thead>
+&lt;tr>
+&lt;th>Field&lt;/th>
+&lt;th>Detail&lt;/th>
+&lt;/tr>
+&lt;/thead>
+&lt;tbody>
+&lt;tr>
+&lt;td>&lt;strong>What it solves&lt;/strong>&lt;/td>
+&lt;td>Prototype of a web platform for consulting the orders of the Bogotá River basin ruling on a map, with an assistant that cites the source of every answer.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Status&lt;/strong>&lt;/td>
+&lt;td>Prototype in development. It is not an official channel and has no endorsement from any authority.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>License&lt;/strong>&lt;/td>
+&lt;td>Code not published.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Code&lt;/strong>&lt;/td>
+&lt;td>Not published.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Started&lt;/strong>&lt;/td>
+&lt;td>First commit: 28 October 2026.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Recognition&lt;/strong>&lt;/td>
+&lt;td>None.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Measured result&lt;/strong>&lt;/td>
+&lt;td>No public figures.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Authorship&lt;/strong>&lt;/td>
+&lt;td>The original idea came from a legal professional. All the development is the author&amp;rsquo;s, in a personal capacity.&lt;/td>
+&lt;/tr>
+&lt;/tbody>
+&lt;/table>
+&lt;h2 id="what-it-does">What it does&lt;/h2>
+&lt;ul>
+&lt;li>Shows an interactive map of the basin with georeferenced orders and context layers that can be switched on at will: municipalities, river network, wetlands and protected areas.&lt;/li>
+&lt;li>When an order is chosen, it highlights the municipalities it concerns and turns on the layers linked to it.&lt;/li>
+&lt;li>Includes a conversational assistant that answers only with fragments of the corpus, cites the order each answer comes from and abstains when no fragment addresses the question.&lt;/li>
+&lt;li>The public corpus covers the 76 orders of the fourth item of the ruling: 12 curated by hand and 64 by automatic extraction.&lt;/li>
+&lt;li>Computes the sub-basin and the order closest to the user&amp;rsquo;s location inside the browser; the position is not sent to the server or logged.&lt;/li>
+&lt;/ul>
+&lt;h2 id="technologies">Technologies&lt;/h2>
+&lt;p>Python, Streamlit, folium on OpenStreetMap, the OpenAI API, SQLite, Docker, uv, pytest and Playwright.&lt;/p>
+&lt;h2 id="design-decisions">Design decisions&lt;/h2>
+&lt;p>Abstention does not depend on a similarity threshold: it is handled by the generation instruction and a later verification of the citations. Each map layer is declared with its source and license. The repository only versions public data; any other data stays out of git. There are query caps per session and per day.&lt;/p>
+&lt;h2 id="how-it-was-tested">How it was tested&lt;/h2>
+&lt;p>A set of evaluation questions (answerable, out of domain and calling for legal judgment) measures whether the citation is correct, whether the assistant abstains when it should and whether it invents citations. In addition, pytest tests and interface walkthroughs with Playwright.&lt;/p>
+&lt;h2 id="known-limits">Known limits&lt;/h2>
+&lt;p>The 64 automatically extracted orders are still to be checked against the official text. The licenses of some layers and the list of municipalities in the basin are to be confirmed. The assistant uses a third-party AI service and makes no legal assessments. The “closest” order depends on the few points that have an assigned site.&lt;/p>
+&lt;hr>
+&lt;p>&lt;em>Personal project, published in a personal capacity. It does not represent the Judicial Branch; using it in a court office requires the corresponding institutional authorizations.&lt;/em>&lt;/p></description></item><item><title>From court-office problems to AI solutions</title><link>https://portfolio.sprintjudicial.com/en/event/taller-asojudiciales-2026/</link><pubDate>Fri, 02 Oct 2026 00:00:00 +0000</pubDate><guid>https://portfolio.sprintjudicial.com/en/event/taller-asojudiciales-2026/</guid><description/></item><item><title>HabeasSafe</title><link>https://portfolio.sprintjudicial.com/en/project/habeassafe/</link><pubDate>Fri, 24 Apr 2026 00:00:00 +0000</pubDate><guid>https://portfolio.sprintjudicial.com/en/project/habeassafe/</guid><description>&lt;table>
+&lt;thead>
+&lt;tr>
+&lt;th>Field&lt;/th>
+&lt;th>Detail&lt;/th>
+&lt;/tr>
+&lt;/thead>
+&lt;tbody>
+&lt;tr>
+&lt;td>&lt;strong>What it solves&lt;/strong>&lt;/td>
+&lt;td>Reversibly anonymizes Colombian legal documents: it replaces personal data, leaves the final decision to a person and allows the original to be restored with an integrity check.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Status&lt;/strong>&lt;/td>
+&lt;td>In development; the repository is at version 1.1.0.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>License&lt;/strong>&lt;/td>
+&lt;td>Code not published. The repository includes an MIT license file.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Code&lt;/strong>&lt;/td>
+&lt;td>Not published.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Started&lt;/strong>&lt;/td>
+&lt;td>First commit: 24 April 2026.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Recognition&lt;/strong>&lt;/td>
+&lt;td>None.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Measured result&lt;/strong>&lt;/td>
+&lt;td>No public figures.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Authorship&lt;/strong>&lt;/td>
+&lt;td>Project created by the author, who developed the detection core and the desktop application. Another contributor provided the web interface, the MCP server and improvements to the core.&lt;/td>
+&lt;/tr>
+&lt;/tbody>
+&lt;/table>
+&lt;h2 id="what-it-does">What it does&lt;/h2>
+&lt;ul>
+&lt;li>Detects personal data in legal documents: names, identification numbers, case numbers, addresses, phone numbers, email addresses and dates of birth.&lt;/li>
+&lt;li>Combines deterministic detectors, written for Colombian formats, with language models that fall back on one another automatically.&lt;/li>
+&lt;li>Shows the original text next to the anonymized one and a table where a person includes or excludes each item before exporting.&lt;/li>
+&lt;li>Stores a mapping that allows the original document to be restored and checks its integrity with a SHA-256 fingerprint.&lt;/li>
+&lt;li>Offers three interfaces over the same core: web with a REST API, desktop application and a command line for batches; plus an MCP server for AI clients.&lt;/li>
+&lt;/ul>
+&lt;h2 id="technologies">Technologies&lt;/h2>
+&lt;p>Python, FastAPI, Uvicorn, Tkinter, Click, spaCy, dependency-free JavaScript, Node.js (MCP server), Docker and pytest.&lt;/p>
+&lt;h2 id="design-decisions">Design decisions&lt;/h2>
+&lt;p>Human oversight is part of the flow: nothing is exported until a person reviews the table of detected data. If no language model answers, a deterministic fallback engine remains. Entities are not merged across paragraph breaks, so headings are not dragged in. The design takes as reference Law 1581 of 2012, Decree 1377 of 2013, Agreement PCSJA24-12243 and Ruling T-323 of 2024.&lt;/p>
+&lt;h2 id="how-it-was-tested">How it was tested&lt;/h2>
+&lt;p>Automated suite with pytest and a per-data-type evaluation on a synthetic corpus of documents, included in the repository.&lt;/p>
+&lt;h2 id="known-limits">Known limits&lt;/h2>
+&lt;p>According to the repository&amp;rsquo;s own evaluation, simple proper names and names written in capitals are the class with the lowest hit rate, so human review is not optional. Some levels of the cascade use third-party AI services.&lt;/p>
+&lt;hr>
+&lt;p>&lt;em>Personal project, published in a personal capacity. It does not represent the Judicial Branch; using it in a court office requires the corresponding institutional authorizations.&lt;/em>&lt;/p></description></item><item><title>FocusCoach DISC</title><link>https://portfolio.sprintjudicial.com/en/project/focuscoach/</link><pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate><guid>https://portfolio.sprintjudicial.com/en/project/focuscoach/</guid><description>&lt;table>
 &lt;thead>
 &lt;tr>
 &lt;th>Field&lt;/th>

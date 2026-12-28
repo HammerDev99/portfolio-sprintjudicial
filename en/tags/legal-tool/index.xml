@@ -1,4 +1,63 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Legal Tool | Daniel Arbeláez Álvarez</title><link>https://portfolio.sprintjudicial.com/en/tags/legal-tool/</link><atom:link href="https://portfolio.sprintjudicial.com/en/tags/legal-tool/index.xml" rel="self" type="application/rss+xml"/><description>Legal Tool</description><generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Fri, 06 Mar 2026 00:00:00 +0000</lastBuildDate><image><url>https://portfolio.sprintjudicial.com/media/icon_hu7729264130191091259.png</url><title>Legal Tool</title><link>https://portfolio.sprintjudicial.com/en/tags/legal-tool/</link></image><item><title>DisciplinaJudicialAI</title><link>https://portfolio.sprintjudicial.com/en/project/disciplina-judicial-ai/</link><pubDate>Fri, 06 Mar 2026 00:00:00 +0000</pubDate><guid>https://portfolio.sprintjudicial.com/en/project/disciplina-judicial-ai/</guid><description>&lt;table>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Legal Tool | Daniel Arbeláez Álvarez</title><link>https://portfolio.sprintjudicial.com/en/tags/legal-tool/</link><atom:link href="https://portfolio.sprintjudicial.com/en/tags/legal-tool/index.xml" rel="self" type="application/rss+xml"/><description>Legal Tool</description><generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Fri, 24 Apr 2026 00:00:00 +0000</lastBuildDate><image><url>https://portfolio.sprintjudicial.com/media/icon_hu7729264130191091259.png</url><title>Legal Tool</title><link>https://portfolio.sprintjudicial.com/en/tags/legal-tool/</link></image><item><title>HabeasSafe</title><link>https://portfolio.sprintjudicial.com/en/project/habeassafe/</link><pubDate>Fri, 24 Apr 2026 00:00:00 +0000</pubDate><guid>https://portfolio.sprintjudicial.com/en/project/habeassafe/</guid><description>&lt;table>
+&lt;thead>
+&lt;tr>
+&lt;th>Field&lt;/th>
+&lt;th>Detail&lt;/th>
+&lt;/tr>
+&lt;/thead>
+&lt;tbody>
+&lt;tr>
+&lt;td>&lt;strong>What it solves&lt;/strong>&lt;/td>
+&lt;td>Reversibly anonymizes Colombian legal documents: it replaces personal data, leaves the final decision to a person and allows the original to be restored with an integrity check.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Status&lt;/strong>&lt;/td>
+&lt;td>In development; the repository is at version 1.1.0.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>License&lt;/strong>&lt;/td>
+&lt;td>Code not published. The repository includes an MIT license file.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Code&lt;/strong>&lt;/td>
+&lt;td>Not published.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Started&lt;/strong>&lt;/td>
+&lt;td>First commit: 24 April 2026.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Recognition&lt;/strong>&lt;/td>
+&lt;td>None.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Measured result&lt;/strong>&lt;/td>
+&lt;td>No public figures.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Authorship&lt;/strong>&lt;/td>
+&lt;td>Project created by the author, who developed the detection core and the desktop application. Another contributor provided the web interface, the MCP server and improvements to the core.&lt;/td>
+&lt;/tr>
+&lt;/tbody>
+&lt;/table>
+&lt;h2 id="what-it-does">What it does&lt;/h2>
+&lt;ul>
+&lt;li>Detects personal data in legal documents: names, identification numbers, case numbers, addresses, phone numbers, email addresses and dates of birth.&lt;/li>
+&lt;li>Combines deterministic detectors, written for Colombian formats, with language models that fall back on one another automatically.&lt;/li>
+&lt;li>Shows the original text next to the anonymized one and a table where a person includes or excludes each item before exporting.&lt;/li>
+&lt;li>Stores a mapping that allows the original document to be restored and checks its integrity with a SHA-256 fingerprint.&lt;/li>
+&lt;li>Offers three interfaces over the same core: web with a REST API, desktop application and a command line for batches; plus an MCP server for AI clients.&lt;/li>
+&lt;/ul>
+&lt;h2 id="technologies">Technologies&lt;/h2>
+&lt;p>Python, FastAPI, Uvicorn, Tkinter, Click, spaCy, dependency-free JavaScript, Node.js (MCP server), Docker and pytest.&lt;/p>
+&lt;h2 id="design-decisions">Design decisions&lt;/h2>
+&lt;p>Human oversight is part of the flow: nothing is exported until a person reviews the table of detected data. If no language model answers, a deterministic fallback engine remains. Entities are not merged across paragraph breaks, so headings are not dragged in. The design takes as reference Law 1581 of 2012, Decree 1377 of 2013, Agreement PCSJA24-12243 and Ruling T-323 of 2024.&lt;/p>
+&lt;h2 id="how-it-was-tested">How it was tested&lt;/h2>
+&lt;p>Automated suite with pytest and a per-data-type evaluation on a synthetic corpus of documents, included in the repository.&lt;/p>
+&lt;h2 id="known-limits">Known limits&lt;/h2>
+&lt;p>According to the repository&amp;rsquo;s own evaluation, simple proper names and names written in capitals are the class with the lowest hit rate, so human review is not optional. Some levels of the cascade use third-party AI services.&lt;/p>
+&lt;hr>
+&lt;p>&lt;em>Personal project, published in a personal capacity. It does not represent the Judicial Branch; using it in a court office requires the corresponding institutional authorizations.&lt;/em>&lt;/p></description></item><item><title>DisciplinaJudicialAI</title><link>https://portfolio.sprintjudicial.com/en/project/disciplina-judicial-ai/</link><pubDate>Fri, 06 Mar 2026 00:00:00 +0000</pubDate><guid>https://portfolio.sprintjudicial.com/en/project/disciplina-judicial-ai/</guid><description>&lt;table>
 &lt;thead>
 &lt;tr>
 &lt;th>Field&lt;/th>

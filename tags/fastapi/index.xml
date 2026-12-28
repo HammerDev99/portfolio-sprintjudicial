@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>FastAPI | Daniel Arbeláez Álvarez</title><link>https://portfolio.sprintjudicial.com/tags/fastapi/</link><atom:link href="https://portfolio.sprintjudicial.com/tags/fastapi/index.xml" rel="self" type="application/rss+xml"/><description>FastAPI</description><generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>es</language><lastBuildDate>Fri, 24 Apr 2026 00:00:00 +0000</lastBuildDate><image><url>https://portfolio.sprintjudicial.com/media/icon_hu7729264130191091259.png</url><title>FastAPI</title><link>https://portfolio.sprintjudicial.com/tags/fastapi/</link></image><item><title>HabeasSafe</title><link>https://portfolio.sprintjudicial.com/project/habeassafe/</link><pubDate>Fri, 24 Apr 2026 00:00:00 +0000</pubDate><guid>https://portfolio.sprintjudicial.com/project/habeassafe/</guid><description>&lt;table>
+&lt;thead>
+&lt;tr>
+&lt;th>Campo&lt;/th>
+&lt;th>Detalle&lt;/th>
+&lt;/tr>
+&lt;/thead>
+&lt;tbody>
+&lt;tr>
+&lt;td>&lt;strong>Qué resuelve&lt;/strong>&lt;/td>
+&lt;td>Anonimiza documentos legales colombianos de forma reversible: reemplaza los datos personales, deja la decisión final a una persona y permite restaurar el original con verificación de integridad.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Estado&lt;/strong>&lt;/td>
+&lt;td>En desarrollo; el repositorio va en la versión 1.1.0.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Licencia&lt;/strong>&lt;/td>
+&lt;td>Código no publicado. El repositorio incluye un archivo de licencia MIT.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Código&lt;/strong>&lt;/td>
+&lt;td>No publicado.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Inicio&lt;/strong>&lt;/td>
+&lt;td>Primer commit: 24/04/2026.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Reconocimientos&lt;/strong>&lt;/td>
+&lt;td>Ninguno.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Resultado medido&lt;/strong>&lt;/td>
+&lt;td>Sin cifras públicas.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Autoría&lt;/strong>&lt;/td>
+&lt;td>Proyecto creado por el autor, que desarrolló el núcleo de detección y la aplicación de escritorio. Otro colaborador aportó la interfaz web, el servidor MCP y mejoras al núcleo.&lt;/td>
+&lt;/tr>
+&lt;/tbody>
+&lt;/table>
+&lt;h2 id="qué-hace">Qué hace&lt;/h2>
+&lt;ul>
+&lt;li>Detecta datos personales en documentos legales: nombres, números de identificación, números de radicación, direcciones, teléfonos, correos y fechas de nacimiento.&lt;/li>
+&lt;li>Combina detectores deterministas, escritos para los formatos colombianos, con modelos de lenguaje que tienen respaldo automático entre sí.&lt;/li>
+&lt;li>Muestra el texto original junto al anonimizado y una tabla donde una persona incluye o excluye cada dato antes de exportar.&lt;/li>
+&lt;li>Guarda un mapeo que permite restaurar el documento original y comprueba su integridad con una huella SHA-256.&lt;/li>
+&lt;li>Ofrece tres interfaces sobre el mismo núcleo: web con API REST, aplicación de escritorio y línea de comandos para lotes; además, un servidor MCP para clientes de IA.&lt;/li>
+&lt;/ul>
+&lt;h2 id="tecnologías">Tecnologías&lt;/h2>
+&lt;p>Python, FastAPI, Uvicorn, Tkinter, Click, spaCy, JavaScript sin dependencias, Node.js (servidor MCP), Docker y pytest.&lt;/p>
+&lt;h2 id="decisiones-de-diseño">Decisiones de diseño&lt;/h2>
+&lt;p>La supervisión humana es parte del flujo: nada se exporta sin que una persona revise la tabla de datos detectados. Si ningún modelo de lenguaje responde, queda un motor determinista de contingencia. Las entidades no se fusionan a través de saltos de párrafo, para no arrastrar encabezados. El diseño toma como referencia la Ley 1581 de 2012, el Decreto 1377 de 2013, el Acuerdo PCSJA24-12243 y la Sentencia T-323 de 2024.&lt;/p>
+&lt;h2 id="cómo-se-probó">Cómo se probó&lt;/h2>
+&lt;p>Suite automatizada con pytest y una evaluación por tipo de dato sobre un corpus sintético de documentos, incluido en el repositorio.&lt;/p>
+&lt;h2 id="límites-conocidos">Límites conocidos&lt;/h2>
+&lt;p>Según la evaluación del propio repositorio, los nombres propios simples y los escritos en mayúsculas son la clase con menor acierto, por lo que la revisión humana no es opcional. Algunos niveles de la cascada usan servicios de IA de terceros.&lt;/p>
+&lt;hr>
+&lt;p>&lt;em>Proyecto personal, publicado a título personal. No representa a la Rama Judicial; su uso en un despacho requiere las autorizaciones institucionales que correspondan.&lt;/em>&lt;/p></description></item></channel></rss>
