@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Pandas | Daniel Arbeláez Álvarez</title><link>https://portfolio.sprintjudicial.com/en/tags/pandas/</link><atom:link href="https://portfolio.sprintjudicial.com/en/tags/pandas/index.xml" rel="self" type="application/rss+xml"/><description>Pandas</description><generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Thu, 15 Dec 2022 00:00:00 +0000</lastBuildDate><image><url>https://portfolio.sprintjudicial.com/media/icon_hu7729264130191091259.png</url><title>Pandas</title><link>https://portfolio.sprintjudicial.com/en/tags/pandas/</link></image><item><title>Spotify top tracks by genre</title><link>https://portfolio.sprintjudicial.com/en/project/spotify-top-por-genero/</link><pubDate>Thu, 15 Dec 2022 00:00:00 +0000</pubDate><guid>https://portfolio.sprintjudicial.com/en/project/spotify-top-por-genero/</guid><description>&lt;table>
+&lt;thead>
+&lt;tr>
+&lt;th>Field&lt;/th>
+&lt;th>Detail&lt;/th>
+&lt;/tr>
+&lt;/thead>
+&lt;tbody>
+&lt;tr>
+&lt;td>&lt;strong>What it solves&lt;/strong>&lt;/td>
+&lt;td>Queries a Colombian top-tracks playlist through the Spotify API and saves one CSV file per music genre.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Status&lt;/strong>&lt;/td>
+&lt;td>Published.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>License&lt;/strong>&lt;/td>
+&lt;td>MIT, &amp;ldquo;Copyright (c) 2022 Daniel Arbeláez&amp;rdquo;.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Code&lt;/strong>&lt;/td>
+&lt;td>&lt;a href="https://github.com/HammerDev99/get-info-spotify-api" target="_blank" rel="noopener">HammerDev99/get-info-spotify-api&lt;/a>&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Started&lt;/strong>&lt;/td>
+&lt;td>First commit: 15 December 2022.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Recognition&lt;/strong>&lt;/td>
+&lt;td>None.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Measured result&lt;/strong>&lt;/td>
+&lt;td>No public figures; code open.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Authorship&lt;/strong>&lt;/td>
+&lt;td>Coursework by the author, developed with the author&amp;rsquo;s own equipment and accounts, without any commission or instruction from any entity or office.&lt;/td>
+&lt;/tr>
+&lt;/tbody>
+&lt;/table>
+&lt;h2 id="what-it-does">What it does&lt;/h2>
+&lt;ul>
+&lt;li>Authenticates with app credentials and reads the tracks of a playlist.&lt;/li>
+&lt;li>Takes the genre from each track&amp;rsquo;s artist, because the API does not assign genres to tracks.&lt;/li>
+&lt;li>Groups the result with pandas and writes one CSV per genre.&lt;/li>
+&lt;li>The README recounts the difficulties found and the lessons learned.&lt;/li>
+&lt;/ul>
+&lt;h2 id="technologies">Technologies&lt;/h2>
+&lt;p>Python, Spotipy and pandas.&lt;/p>
+&lt;h2 id="known-limits">Known limits&lt;/h2>
+&lt;p>Each track is classified by its artist&amp;rsquo;s first genre. Running it requires your own Spotify API credentials.&lt;/p>
+&lt;hr>
+&lt;p>&lt;em>Personal free-software tool, published in a personal capacity. It does not represent the Judicial Branch; using it in a court office requires the corresponding institutional authorizations.&lt;/em>&lt;/p></description></item></channel></rss>

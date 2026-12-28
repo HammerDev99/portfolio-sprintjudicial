@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Power BI | Daniel Arbeláez Álvarez</title><link>https://portfolio.sprintjudicial.com/en/tags/power-bi/</link><atom:link href="https://portfolio.sprintjudicial.com/en/tags/power-bi/index.xml" rel="self" type="application/rss+xml"/><description>Power BI</description><generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Thu, 14 May 2026 00:00:00 +0000</lastBuildDate><image><url>https://portfolio.sprintjudicial.com/media/icon_hu7729264130191091259.png</url><title>Power BI</title><link>https://portfolio.sprintjudicial.com/en/tags/power-bi/</link></image><item><title>Data cleaning and visualization with OpenRefine</title><link>https://portfolio.sprintjudicial.com/en/project/limpieza-visualizacion-datos/</link><pubDate>Thu, 14 May 2026 00:00:00 +0000</pubDate><guid>https://portfolio.sprintjudicial.com/en/project/limpieza-visualizacion-datos/</guid><description>&lt;table>
+&lt;thead>
+&lt;tr>
+&lt;th>Field&lt;/th>
+&lt;th>Detail&lt;/th>
+&lt;/tr>
+&lt;/thead>
+&lt;tbody>
+&lt;tr>
+&lt;td>&lt;strong>What it solves&lt;/strong>&lt;/td>
+&lt;td>Two data-cleaning workflows with OpenRefine and their visualization: one in Power BI and one in Python.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Status&lt;/strong>&lt;/td>
+&lt;td>Published (academic work).&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>License&lt;/strong>&lt;/td>
+&lt;td>Public repository without a license file.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Code&lt;/strong>&lt;/td>
+&lt;td>&lt;a href="https://github.com/HammerDev99/data_refine" target="_blank" rel="noopener">HammerDev99/data_refine&lt;/a>&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Started&lt;/strong>&lt;/td>
+&lt;td>First commit: 14 May 2026.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Recognition&lt;/strong>&lt;/td>
+&lt;td>None.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Measured result&lt;/strong>&lt;/td>
+&lt;td>No public figures on use; deliverables open in the repository.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Authorship&lt;/strong>&lt;/td>
+&lt;td>Coursework by the author, developed with the author&amp;rsquo;s own equipment and accounts, without any commission or instruction from any entity or office.&lt;/td>
+&lt;/tr>
+&lt;/tbody>
+&lt;/table>
+&lt;h2 id="what-it-does">What it does&lt;/h2>
+&lt;ul>
+&lt;li>Activity I: cleans a sales dataset of 18,000 records with 100 transformations in OpenRefine; fingerprint clustering reduces 227 variants of one category to 30 values.&lt;/li>
+&lt;li>Presents those sales in a Power BI dashboard with five visualizations, three DAX measures and a calendar table.&lt;/li>
+&lt;li>Activity II: cleans two cause-of-death datasets separately (Our World in Data and Kaggle / IHME GBD) and joins them with the World Bank classification of economies.&lt;/li>
+&lt;li>Generates six visualizations with a Python script.&lt;/li>
+&lt;/ul>
+&lt;h2 id="technologies">Technologies&lt;/h2>
+&lt;p>OpenRefine, GREL, Power BI, DAX, Python, pandas and plotly.&lt;/p>
+&lt;h2 id="known-limits">Known limits&lt;/h2>
+&lt;p>The README marks Activity II as in progress. The datasets belong to third parties and keep their own terms of use.&lt;/p>
+&lt;hr>
+&lt;p>&lt;em>Personal project, published in a personal capacity. It does not represent the Judicial Branch; using it in a court office requires the corresponding institutional authorizations.&lt;/em>&lt;/p></description></item><item><title>Data science jobs dashboard</title><link>https://portfolio.sprintjudicial.com/en/project/tablero-empleos-ciencia-datos/</link><pubDate>Wed, 19 Oct 2022 00:00:00 +0000</pubDate><guid>https://portfolio.sprintjudicial.com/en/project/tablero-empleos-ciencia-datos/</guid><description>&lt;table>
+&lt;thead>
+&lt;tr>
+&lt;th>Field&lt;/th>
+&lt;th>Detail&lt;/th>
+&lt;/tr>
+&lt;/thead>
+&lt;tbody>
+&lt;tr>
+&lt;td>&lt;strong>What it solves&lt;/strong>&lt;/td>
+&lt;td>Power BI dashboard on salaries for data science jobs, with a star schema built from an open dataset.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Status&lt;/strong>&lt;/td>
+&lt;td>Published.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>License&lt;/strong>&lt;/td>
+&lt;td>Public repository without a license file.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Code&lt;/strong>&lt;/td>
+&lt;td>&lt;a href="https://github.com/HammerDev99/BI-Analyst-Project" target="_blank" rel="noopener">HammerDev99/BI-Analyst-Project&lt;/a>&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Started&lt;/strong>&lt;/td>
+&lt;td>First commit: 19 October 2022.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Recognition&lt;/strong>&lt;/td>
+&lt;td>None.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Measured result&lt;/strong>&lt;/td>
+&lt;td>No public figures on use; documentation open.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Authorship&lt;/strong>&lt;/td>
+&lt;td>Coursework by the author, developed with the author&amp;rsquo;s own equipment and accounts, without any commission or instruction from any entity or office.&lt;/td>
+&lt;/tr>
+&lt;/tbody>
+&lt;/table>
+&lt;h2 id="what-it-does">What it does&lt;/h2>
+&lt;ul>
+&lt;li>Splits a salaries CSV file into six tables (among them job, remote ratio, company, country and employee level) and relates them in a star schema.&lt;/li>
+&lt;li>Documents the entity-relationship diagram and the data type of each column.&lt;/li>
+&lt;li>Defines calculated measures in DAX and presents them in several tabs, with filters by country, position, employment type and year.&lt;/li>
+&lt;/ul>
+&lt;p>
+&lt;figure >
+&lt;div class="flex justify-center ">
+&lt;div class="w-100" >&lt;img alt="Main tab of the Power BI dashboard" srcset="
+/en/project/tablero-empleos-ciencia-datos/tablero_hu8256479996285268123.webp 400w,
+/en/project/tablero-empleos-ciencia-datos/tablero_hu4085212322576935853.webp 760w,
+/en/project/tablero-empleos-ciencia-datos/tablero_hu15712993591993333771.webp 1200w"
+src="https://portfolio.sprintjudicial.com/en/project/tablero-empleos-ciencia-datos/tablero_hu8256479996285268123.webp"
+width="760"
+height="436"
+loading="lazy" data-zoomable />&lt;/div>
+&lt;/div>&lt;/figure>
+&lt;/p>
+&lt;h2 id="technologies">Technologies&lt;/h2>
+&lt;p>Power BI, DAX, Excel and Visio.&lt;/p>
+&lt;h2 id="known-limits">Known limits&lt;/h2>
+&lt;p>The repository contains the documentation and screenshots of the dashboard, not an interactive online version.&lt;/p>
+&lt;hr>
+&lt;p>&lt;em>Personal project, published in a personal capacity. It does not represent the Judicial Branch; using it in a court office requires the corresponding institutional authorizations.&lt;/em>&lt;/p></description></item></channel></rss>

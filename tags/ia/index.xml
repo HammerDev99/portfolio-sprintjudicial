@@ -1,4 +1,61 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>IA | Daniel Arbeláez Álvarez</title><link>https://portfolio.sprintjudicial.com/tags/ia/</link><atom:link href="https://portfolio.sprintjudicial.com/tags/ia/index.xml" rel="self" type="application/rss+xml"/><description>IA</description><generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>es</language><lastBuildDate>Thu, 12 Nov 2026 00:00:00 +0000</lastBuildDate><image><url>https://portfolio.sprintjudicial.com/media/icon_hu7729264130191091259.png</url><title>IA</title><link>https://portfolio.sprintjudicial.com/tags/ia/</link></image><item><title>Popular Río Bogotá en el conversatorio sobre el caso del río Bogotá</title><link>https://portfolio.sprintjudicial.com/event/conversatorio-rio-bogota-2026/</link><pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate><guid>https://portfolio.sprintjudicial.com/event/conversatorio-rio-bogota-2026/</guid><description/></item><item><title>Sentencias que se ven, decisiones que se entienden</title><link>https://portfolio.sprintjudicial.com/event/encuentro-proteccion-ninez-2026/</link><pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate><guid>https://portfolio.sprintjudicial.com/event/encuentro-proteccion-ninez-2026/</guid><description/></item><item><title>De los problemas del despacho a soluciones con IA</title><link>https://portfolio.sprintjudicial.com/event/taller-asojudiciales-2026/</link><pubDate>Fri, 02 Oct 2026 00:00:00 +0000</pubDate><guid>https://portfolio.sprintjudicial.com/event/taller-asojudiciales-2026/</guid><description/></item><item><title>CDAID</title><link>https://portfolio.sprintjudicial.com/project/cdaid/</link><pubDate>Fri, 06 Mar 2026 00:00:00 +0000</pubDate><guid>https://portfolio.sprintjudicial.com/project/cdaid/</guid><description>&lt;table>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>IA | Daniel Arbeláez Álvarez</title><link>https://portfolio.sprintjudicial.com/tags/ia/</link><atom:link href="https://portfolio.sprintjudicial.com/tags/ia/index.xml" rel="self" type="application/rss+xml"/><description>IA</description><generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>es</language><lastBuildDate>Thu, 12 Nov 2026 00:00:00 +0000</lastBuildDate><image><url>https://portfolio.sprintjudicial.com/media/icon_hu7729264130191091259.png</url><title>IA</title><link>https://portfolio.sprintjudicial.com/tags/ia/</link></image><item><title>Popular Río Bogotá en el conversatorio sobre el caso del río Bogotá</title><link>https://portfolio.sprintjudicial.com/event/conversatorio-rio-bogota-2026/</link><pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate><guid>https://portfolio.sprintjudicial.com/event/conversatorio-rio-bogota-2026/</guid><description/></item><item><title>Sentencias que se ven, decisiones que se entienden</title><link>https://portfolio.sprintjudicial.com/event/encuentro-proteccion-ninez-2026/</link><pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate><guid>https://portfolio.sprintjudicial.com/event/encuentro-proteccion-ninez-2026/</guid><description/></item><item><title>De los problemas del despacho a soluciones con IA</title><link>https://portfolio.sprintjudicial.com/event/taller-asojudiciales-2026/</link><pubDate>Fri, 02 Oct 2026 00:00:00 +0000</pubDate><guid>https://portfolio.sprintjudicial.com/event/taller-asojudiciales-2026/</guid><description/></item><item><title>FocusCoach DISC</title><link>https://portfolio.sprintjudicial.com/project/focuscoach/</link><pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate><guid>https://portfolio.sprintjudicial.com/project/focuscoach/</guid><description>&lt;table>
+&lt;thead>
+&lt;tr>
+&lt;th>Campo&lt;/th>
+&lt;th>Detalle&lt;/th>
+&lt;/tr>
+&lt;/thead>
+&lt;tbody>
+&lt;tr>
+&lt;td>&lt;strong>Qué resuelve&lt;/strong>&lt;/td>
+&lt;td>Asistente conversacional que adapta estrategias de productividad y comunicación al perfil DISC de cada persona.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Estado&lt;/strong>&lt;/td>
+&lt;td>Publicado, con demo pública.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Licencia&lt;/strong>&lt;/td>
+&lt;td>Repositorio público sin archivo de licencia.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Código&lt;/strong>&lt;/td>
+&lt;td>&lt;a href="https://github.com/HammerDev99/FocusCoach" target="_blank" rel="noopener">HammerDev99/FocusCoach&lt;/a>&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Demo&lt;/strong>&lt;/td>
+&lt;td>&lt;a href="https://focuscoach.streamlit.app" target="_blank" rel="noopener">focuscoach.streamlit.app&lt;/a>. La demo usa servicios de IA de terceros. No ingreses datos personales ni información de procesos reales.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Inicio&lt;/strong>&lt;/td>
+&lt;td>Primer commit: 02/04/2026.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Reconocimientos&lt;/strong>&lt;/td>
+&lt;td>Ninguno.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Resultado medido&lt;/strong>&lt;/td>
+&lt;td>Sin cifras públicas; código y demo abiertos.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Autoría&lt;/strong>&lt;/td>
+&lt;td>Proyecto personal del autor, desarrollado con equipo y cuentas propias, sin encargo ni instrucción de ninguna entidad o dependencia.&lt;/td>
+&lt;/tr>
+&lt;/tbody>
+&lt;/table>
+&lt;h2 id="qué-hace">Qué hace&lt;/h2>
+&lt;ul>
+&lt;li>Ayuda a comprender el perfil DISC propio (Dominante, Influyente, Sereno, Concienzudo).&lt;/li>
+&lt;li>Propone estrategias de productividad según ese perfil y pautas para comunicarse con personas de otros perfiles.&lt;/li>
+&lt;li>Guarda ideas en una lista de espera para no perder el foco y acompaña el cierre de proyectos con un marco de trabajo por sprints.&lt;/li>
+&lt;/ul>
+&lt;h2 id="tecnologías">Tecnologías&lt;/h2>
+&lt;p>Python, Streamlit, la API Responses de OpenAI y, de forma opcional, el OCR de Mistral AI.&lt;/p>
+&lt;h2 id="límites-conocidos">Límites conocidos&lt;/h2>
+&lt;p>La demo usa servicios de IA de terceros, por lo que no deben ingresarse datos personales. El repositorio no publica una evaluación de la calidad de las respuestas.&lt;/p>
+&lt;hr>
+&lt;p>&lt;em>Proyecto personal, publicado a título personal. No representa a la Rama Judicial; su uso en un despacho requiere las autorizaciones institucionales que correspondan.&lt;/em>&lt;/p></description></item><item><title>CDAID</title><link>https://portfolio.sprintjudicial.com/project/cdaid/</link><pubDate>Fri, 06 Mar 2026 00:00:00 +0000</pubDate><guid>https://portfolio.sprintjudicial.com/project/cdaid/</guid><description>&lt;table>
 &lt;thead>
 &lt;tr>
 &lt;th>Campo&lt;/th>

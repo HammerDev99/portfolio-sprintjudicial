@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>JavaScript | Daniel Arbeláez Álvarez</title><link>https://portfolio.sprintjudicial.com/en/tags/javascript/</link><atom:link href="https://portfolio.sprintjudicial.com/en/tags/javascript/index.xml" rel="self" type="application/rss+xml"/><description>JavaScript</description><generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Sun, 10 Aug 2025 00:00:00 +0000</lastBuildDate><image><url>https://portfolio.sprintjudicial.com/media/icon_hu7729264130191091259.png</url><title>JavaScript</title><link>https://portfolio.sprintjudicial.com/en/tags/javascript/</link></image><item><title>Sprint Judicial website</title><link>https://portfolio.sprintjudicial.com/en/project/sitio-sprint-judicial/</link><pubDate>Sun, 10 Aug 2025 00:00:00 +0000</pubDate><guid>https://portfolio.sprintjudicial.com/en/project/sitio-sprint-judicial/</guid><description>&lt;table>
+&lt;thead>
+&lt;tr>
+&lt;th>Field&lt;/th>
+&lt;th>Detail&lt;/th>
+&lt;/tr>
+&lt;/thead>
+&lt;tbody>
+&lt;tr>
+&lt;td>&lt;strong>What it solves&lt;/strong>&lt;/td>
+&lt;td>Single-page site, with no JavaScript dependencies, that gathers my free-software tools, teaching and writing.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Status&lt;/strong>&lt;/td>
+&lt;td>Published.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>License&lt;/strong>&lt;/td>
+&lt;td>MIT, &amp;ldquo;Copyright (c) 2025 Daniel Arbeláez Álvarez&amp;rdquo;.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Code&lt;/strong>&lt;/td>
+&lt;td>&lt;a href="https://github.com/HammerDev99/main-sprintjudicial" target="_blank" rel="noopener">HammerDev99/main-sprintjudicial&lt;/a>&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Site&lt;/strong>&lt;/td>
+&lt;td>&lt;a href="https://www.sprintjudicial.com" target="_blank" rel="noopener">www.sprintjudicial.com&lt;/a>&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Started&lt;/strong>&lt;/td>
+&lt;td>First commit: 10 August 2025.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Recognition&lt;/strong>&lt;/td>
+&lt;td>None.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Measured result&lt;/strong>&lt;/td>
+&lt;td>No public figures; code open.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Authorship&lt;/strong>&lt;/td>
+&lt;td>Personal project of the author, developed with the author&amp;rsquo;s own equipment and accounts, without any commission or instruction from any entity or office.&lt;/td>
+&lt;/tr>
+&lt;/tbody>
+&lt;/table>
+&lt;h2 id="what-it-does">What it does&lt;/h2>
+&lt;ul>
+&lt;li>Presents on a single page what I do, the published tools, open mentoring, teaching and writing.&lt;/li>
+&lt;li>Opens with a rotating phrase that can be paused and does not rotate when the system asks for reduced motion.&lt;/li>
+&lt;li>States on the page itself that it offers no commercial services and receives no payments.&lt;/li>
+&lt;/ul>
+&lt;h2 id="technologies">Technologies&lt;/h2>
+&lt;p>HTML5, CSS3, library-free JavaScript, nginx and Docker.&lt;/p>
+&lt;h2 id="design-decisions">Design decisions&lt;/h2>
+&lt;p>Single page without jQuery, Bootstrap or React; styles with BEM naming and design tokens; nginx server with security headers; no Google Analytics.&lt;/p>
+&lt;h2 id="how-it-was-tested">How it was tested&lt;/h2>
+&lt;p>Nine test files that run on Node alone (structure, accessibility, SEO, CSS, links, content rules and the rotating phrase), plus HTML, CSS and JavaScript linters.&lt;/p>
+&lt;h2 id="known-limits">Known limits&lt;/h2>
+&lt;p>The linters already reported earlier findings; the repository&amp;rsquo;s rule is not to introduce new ones.&lt;/p>
+&lt;hr>
+&lt;p>&lt;em>Personal free-software tool, published in a personal capacity. It does not represent the Judicial Branch; using it in a court office requires the corresponding institutional authorizations.&lt;/em>&lt;/p></description></item></channel></rss>

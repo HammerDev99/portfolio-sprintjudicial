@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Aplicación De Escritorio | Daniel Arbeláez Álvarez</title><link>https://portfolio.sprintjudicial.com/tags/aplicacion-de-escritorio/</link><atom:link href="https://portfolio.sprintjudicial.com/tags/aplicacion-de-escritorio/index.xml" rel="self" type="application/rss+xml"/><description>Aplicación De Escritorio</description><generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>es</language><lastBuildDate>Thu, 28 Oct 2021 00:00:00 +0000</lastBuildDate><image><url>https://portfolio.sprintjudicial.com/media/icon_hu7729264130191091259.png</url><title>Aplicación De Escritorio</title><link>https://portfolio.sprintjudicial.com/tags/aplicacion-de-escritorio/</link></image><item><title>Operaciones con vectores y matrices en Java</title><link>https://portfolio.sprintjudicial.com/project/vectores-matrices-java/</link><pubDate>Thu, 28 Oct 2021 00:00:00 +0000</pubDate><guid>https://portfolio.sprintjudicial.com/project/vectores-matrices-java/</guid><description>&lt;table>
+&lt;thead>
+&lt;tr>
+&lt;th>Campo&lt;/th>
+&lt;th>Detalle&lt;/th>
+&lt;/tr>
+&lt;/thead>
+&lt;tbody>
+&lt;tr>
+&lt;td>&lt;strong>Qué resuelve&lt;/strong>&lt;/td>
+&lt;td>Aplicación de escritorio en Java que genera vectores y matrices y ejecuta operaciones sobre ellos.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Estado&lt;/strong>&lt;/td>
+&lt;td>Publicado.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Licencia&lt;/strong>&lt;/td>
+&lt;td>Repositorio público sin archivo de licencia.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Código&lt;/strong>&lt;/td>
+&lt;td>&lt;a href="https://github.com/HammerDev99/ProyVMM_v4" target="_blank" rel="noopener">HammerDev99/ProyVMM_v4&lt;/a>&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Inicio&lt;/strong>&lt;/td>
+&lt;td>Primer commit: 28/10/2021.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Reconocimientos&lt;/strong>&lt;/td>
+&lt;td>Ninguno.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Resultado medido&lt;/strong>&lt;/td>
+&lt;td>Sin cifras públicas; código abierto.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Autoría&lt;/strong>&lt;/td>
+&lt;td>Proyecto personal del autor, desarrollado con equipo y cuentas propias, sin encargo ni instrucción de ninguna entidad o dependencia.&lt;/td>
+&lt;/tr>
+&lt;/tbody>
+&lt;/table>
+&lt;h2 id="qué-hace">Qué hace&lt;/h2>
+&lt;ul>
+&lt;li>Llena un vector o una matriz con números enteros generados al azar.&lt;/li>
+&lt;li>Ofrece una lista de funciones sobre los datos: sumas, valor mayor y su posición, promedios, ordenamiento e intercambio de filas y columnas.&lt;/li>
+&lt;li>Separa la lógica (clases &lt;code>Vector&lt;/code> y &lt;code>Matriz&lt;/code>) de las ventanas de la interfaz.&lt;/li>
+&lt;/ul>
+&lt;p>
+&lt;figure >
+&lt;div class="flex justify-center ">
+&lt;div class="w-100" >&lt;img alt="Pantalla de matrices de la aplicación" srcset="
+/project/vectores-matrices-java/pantalla-matriz_hu15054632926435523836.webp 400w,
+/project/vectores-matrices-java/pantalla-matriz_hu5622476909833644387.webp 760w,
+/project/vectores-matrices-java/pantalla-matriz_hu12038881552973065091.webp 1200w"
+src="https://portfolio.sprintjudicial.com/project/vectores-matrices-java/pantalla-matriz_hu15054632926435523836.webp"
+width="500"
+height="553"
+loading="lazy" data-zoomable />&lt;/div>
+&lt;/div>&lt;/figure>
+&lt;/p>
+&lt;h2 id="tecnologías">Tecnologías&lt;/h2>
+&lt;p>Java, con proyecto de NetBeans y compilación con Ant.&lt;/p>
+&lt;hr>
+&lt;p>&lt;em>Proyecto personal, publicado a título personal. No representa a la Rama Judicial; su uso en un despacho requiere las autorizaciones institucionales que correspondan.&lt;/em>&lt;/p></description></item></channel></rss>

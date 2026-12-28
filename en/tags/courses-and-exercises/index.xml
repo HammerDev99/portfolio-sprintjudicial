@@ -1,0 +1,344 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Courses and Exercises | Daniel Arbeláez Álvarez</title><link>https://portfolio.sprintjudicial.com/en/tags/courses-and-exercises/</link><atom:link href="https://portfolio.sprintjudicial.com/en/tags/courses-and-exercises/index.xml" rel="self" type="application/rss+xml"/><description>Courses and Exercises</description><generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Thu, 14 May 2026 00:00:00 +0000</lastBuildDate><image><url>https://portfolio.sprintjudicial.com/media/icon_hu7729264130191091259.png</url><title>Courses and Exercises</title><link>https://portfolio.sprintjudicial.com/en/tags/courses-and-exercises/</link></image><item><title>Data cleaning and visualization with OpenRefine</title><link>https://portfolio.sprintjudicial.com/en/project/limpieza-visualizacion-datos/</link><pubDate>Thu, 14 May 2026 00:00:00 +0000</pubDate><guid>https://portfolio.sprintjudicial.com/en/project/limpieza-visualizacion-datos/</guid><description>&lt;table>
+&lt;thead>
+&lt;tr>
+&lt;th>Field&lt;/th>
+&lt;th>Detail&lt;/th>
+&lt;/tr>
+&lt;/thead>
+&lt;tbody>
+&lt;tr>
+&lt;td>&lt;strong>What it solves&lt;/strong>&lt;/td>
+&lt;td>Two data-cleaning workflows with OpenRefine and their visualization: one in Power BI and one in Python.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Status&lt;/strong>&lt;/td>
+&lt;td>Published (academic work).&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>License&lt;/strong>&lt;/td>
+&lt;td>Public repository without a license file.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Code&lt;/strong>&lt;/td>
+&lt;td>&lt;a href="https://github.com/HammerDev99/data_refine" target="_blank" rel="noopener">HammerDev99/data_refine&lt;/a>&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Started&lt;/strong>&lt;/td>
+&lt;td>First commit: 14 May 2026.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Recognition&lt;/strong>&lt;/td>
+&lt;td>None.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Measured result&lt;/strong>&lt;/td>
+&lt;td>No public figures on use; deliverables open in the repository.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Authorship&lt;/strong>&lt;/td>
+&lt;td>Coursework by the author, developed with the author&amp;rsquo;s own equipment and accounts, without any commission or instruction from any entity or office.&lt;/td>
+&lt;/tr>
+&lt;/tbody>
+&lt;/table>
+&lt;h2 id="what-it-does">What it does&lt;/h2>
+&lt;ul>
+&lt;li>Activity I: cleans a sales dataset of 18,000 records with 100 transformations in OpenRefine; fingerprint clustering reduces 227 variants of one category to 30 values.&lt;/li>
+&lt;li>Presents those sales in a Power BI dashboard with five visualizations, three DAX measures and a calendar table.&lt;/li>
+&lt;li>Activity II: cleans two cause-of-death datasets separately (Our World in Data and Kaggle / IHME GBD) and joins them with the World Bank classification of economies.&lt;/li>
+&lt;li>Generates six visualizations with a Python script.&lt;/li>
+&lt;/ul>
+&lt;h2 id="technologies">Technologies&lt;/h2>
+&lt;p>OpenRefine, GREL, Power BI, DAX, Python, pandas and plotly.&lt;/p>
+&lt;h2 id="known-limits">Known limits&lt;/h2>
+&lt;p>The README marks Activity II as in progress. The datasets belong to third parties and keep their own terms of use.&lt;/p>
+&lt;hr>
+&lt;p>&lt;em>Personal project, published in a personal capacity. It does not represent the Judicial Branch; using it in a court office requires the corresponding institutional authorizations.&lt;/em>&lt;/p></description></item><item><title>Microsoft Project schedule generated from CSV</title><link>https://portfolio.sprintjudicial.com/en/project/cronograma-ms-project/</link><pubDate>Sat, 18 Apr 2026 00:00:00 +0000</pubDate><guid>https://portfolio.sprintjudicial.com/en/project/cronograma-ms-project/</guid><description>&lt;table>
+&lt;thead>
+&lt;tr>
+&lt;th>Field&lt;/th>
+&lt;th>Detail&lt;/th>
+&lt;/tr>
+&lt;/thead>
+&lt;tbody>
+&lt;tr>
+&lt;td>&lt;strong>What it solves&lt;/strong>&lt;/td>
+&lt;td>Generates native Microsoft Project XML from CSV files of tasks, resources, assignments and holidays.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Status&lt;/strong>&lt;/td>
+&lt;td>Published (academic work).&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>License&lt;/strong>&lt;/td>
+&lt;td>Public repository without a license file.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Code&lt;/strong>&lt;/td>
+&lt;td>&lt;a href="https://github.com/HammerDev99/GenIA-Mss-Project" target="_blank" rel="noopener">HammerDev99/GenIA-Mss-Project&lt;/a>&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Started&lt;/strong>&lt;/td>
+&lt;td>First commit: 18 April 2026.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Recognition&lt;/strong>&lt;/td>
+&lt;td>None.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Measured result&lt;/strong>&lt;/td>
+&lt;td>No public figures; code open.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Authorship&lt;/strong>&lt;/td>
+&lt;td>Coursework by the author, developed with the author&amp;rsquo;s own equipment and accounts, without any commission or instruction from any entity or office. One commit in the history was generated by an AI coding assistant.&lt;/td>
+&lt;/tr>
+&lt;/tbody>
+&lt;/table>
+&lt;h2 id="what-it-does">What it does&lt;/h2>
+&lt;ul>
+&lt;li>Takes four human-readable CSV files as the single source of schedule data.&lt;/li>
+&lt;li>Writes XML that Microsoft Project opens directly, with the task structure, the Colombian working calendar, resources and assignments.&lt;/li>
+&lt;li>Includes a script that validates consistency between the CSV files and the XML with seven checks.&lt;/li>
+&lt;li>Documents the fallback route: importing the same CSV files with Microsoft Project&amp;rsquo;s Excel wizard.&lt;/li>
+&lt;/ul>
+&lt;h2 id="technologies">Technologies&lt;/h2>
+&lt;p>Python and the Microsoft Project XML format.&lt;/p>
+&lt;h2 id="known-limits">Known limits&lt;/h2>
+&lt;p>The schedule corresponds to a class laboratory case. The baseline and later steps are done by hand in Microsoft Project.&lt;/p>
+&lt;hr>
+&lt;p>&lt;em>Personal project, published in a personal capacity. It does not represent the Judicial Branch; using it in a court office requires the corresponding institutional authorizations.&lt;/em>&lt;/p></description></item><item><title>Spotify top tracks by genre</title><link>https://portfolio.sprintjudicial.com/en/project/spotify-top-por-genero/</link><pubDate>Thu, 15 Dec 2022 00:00:00 +0000</pubDate><guid>https://portfolio.sprintjudicial.com/en/project/spotify-top-por-genero/</guid><description>&lt;table>
+&lt;thead>
+&lt;tr>
+&lt;th>Field&lt;/th>
+&lt;th>Detail&lt;/th>
+&lt;/tr>
+&lt;/thead>
+&lt;tbody>
+&lt;tr>
+&lt;td>&lt;strong>What it solves&lt;/strong>&lt;/td>
+&lt;td>Queries a Colombian top-tracks playlist through the Spotify API and saves one CSV file per music genre.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Status&lt;/strong>&lt;/td>
+&lt;td>Published.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>License&lt;/strong>&lt;/td>
+&lt;td>MIT, &amp;ldquo;Copyright (c) 2022 Daniel Arbeláez&amp;rdquo;.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Code&lt;/strong>&lt;/td>
+&lt;td>&lt;a href="https://github.com/HammerDev99/get-info-spotify-api" target="_blank" rel="noopener">HammerDev99/get-info-spotify-api&lt;/a>&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Started&lt;/strong>&lt;/td>
+&lt;td>First commit: 15 December 2022.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Recognition&lt;/strong>&lt;/td>
+&lt;td>None.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Measured result&lt;/strong>&lt;/td>
+&lt;td>No public figures; code open.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Authorship&lt;/strong>&lt;/td>
+&lt;td>Coursework by the author, developed with the author&amp;rsquo;s own equipment and accounts, without any commission or instruction from any entity or office.&lt;/td>
+&lt;/tr>
+&lt;/tbody>
+&lt;/table>
+&lt;h2 id="what-it-does">What it does&lt;/h2>
+&lt;ul>
+&lt;li>Authenticates with app credentials and reads the tracks of a playlist.&lt;/li>
+&lt;li>Takes the genre from each track&amp;rsquo;s artist, because the API does not assign genres to tracks.&lt;/li>
+&lt;li>Groups the result with pandas and writes one CSV per genre.&lt;/li>
+&lt;li>The README recounts the difficulties found and the lessons learned.&lt;/li>
+&lt;/ul>
+&lt;h2 id="technologies">Technologies&lt;/h2>
+&lt;p>Python, Spotipy and pandas.&lt;/p>
+&lt;h2 id="known-limits">Known limits&lt;/h2>
+&lt;p>Each track is classified by its artist&amp;rsquo;s first genre. Running it requires your own Spotify API credentials.&lt;/p>
+&lt;hr>
+&lt;p>&lt;em>Personal free-software tool, published in a personal capacity. It does not represent the Judicial Branch; using it in a court office requires the corresponding institutional authorizations.&lt;/em>&lt;/p></description></item><item><title>Data science jobs dashboard</title><link>https://portfolio.sprintjudicial.com/en/project/tablero-empleos-ciencia-datos/</link><pubDate>Wed, 19 Oct 2022 00:00:00 +0000</pubDate><guid>https://portfolio.sprintjudicial.com/en/project/tablero-empleos-ciencia-datos/</guid><description>&lt;table>
+&lt;thead>
+&lt;tr>
+&lt;th>Field&lt;/th>
+&lt;th>Detail&lt;/th>
+&lt;/tr>
+&lt;/thead>
+&lt;tbody>
+&lt;tr>
+&lt;td>&lt;strong>What it solves&lt;/strong>&lt;/td>
+&lt;td>Power BI dashboard on salaries for data science jobs, with a star schema built from an open dataset.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Status&lt;/strong>&lt;/td>
+&lt;td>Published.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>License&lt;/strong>&lt;/td>
+&lt;td>Public repository without a license file.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Code&lt;/strong>&lt;/td>
+&lt;td>&lt;a href="https://github.com/HammerDev99/BI-Analyst-Project" target="_blank" rel="noopener">HammerDev99/BI-Analyst-Project&lt;/a>&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Started&lt;/strong>&lt;/td>
+&lt;td>First commit: 19 October 2022.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Recognition&lt;/strong>&lt;/td>
+&lt;td>None.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Measured result&lt;/strong>&lt;/td>
+&lt;td>No public figures on use; documentation open.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Authorship&lt;/strong>&lt;/td>
+&lt;td>Coursework by the author, developed with the author&amp;rsquo;s own equipment and accounts, without any commission or instruction from any entity or office.&lt;/td>
+&lt;/tr>
+&lt;/tbody>
+&lt;/table>
+&lt;h2 id="what-it-does">What it does&lt;/h2>
+&lt;ul>
+&lt;li>Splits a salaries CSV file into six tables (among them job, remote ratio, company, country and employee level) and relates them in a star schema.&lt;/li>
+&lt;li>Documents the entity-relationship diagram and the data type of each column.&lt;/li>
+&lt;li>Defines calculated measures in DAX and presents them in several tabs, with filters by country, position, employment type and year.&lt;/li>
+&lt;/ul>
+&lt;p>
+&lt;figure >
+&lt;div class="flex justify-center ">
+&lt;div class="w-100" >&lt;img alt="Main tab of the Power BI dashboard" srcset="
+/en/project/tablero-empleos-ciencia-datos/tablero_hu8256479996285268123.webp 400w,
+/en/project/tablero-empleos-ciencia-datos/tablero_hu4085212322576935853.webp 760w,
+/en/project/tablero-empleos-ciencia-datos/tablero_hu15712993591993333771.webp 1200w"
+src="https://portfolio.sprintjudicial.com/en/project/tablero-empleos-ciencia-datos/tablero_hu8256479996285268123.webp"
+width="760"
+height="436"
+loading="lazy" data-zoomable />&lt;/div>
+&lt;/div>&lt;/figure>
+&lt;/p>
+&lt;h2 id="technologies">Technologies&lt;/h2>
+&lt;p>Power BI, DAX, Excel and Visio.&lt;/p>
+&lt;h2 id="known-limits">Known limits&lt;/h2>
+&lt;p>The repository contains the documentation and screenshots of the dashboard, not an interactive online version.&lt;/p>
+&lt;hr>
+&lt;p>&lt;em>Personal project, published in a personal capacity. It does not represent the Judicial Branch; using it in a court office requires the corresponding institutional authorizations.&lt;/em>&lt;/p></description></item><item><title>Vector and matrix operations in Java</title><link>https://portfolio.sprintjudicial.com/en/project/vectores-matrices-java/</link><pubDate>Thu, 28 Oct 2021 00:00:00 +0000</pubDate><guid>https://portfolio.sprintjudicial.com/en/project/vectores-matrices-java/</guid><description>&lt;table>
+&lt;thead>
+&lt;tr>
+&lt;th>Field&lt;/th>
+&lt;th>Detail&lt;/th>
+&lt;/tr>
+&lt;/thead>
+&lt;tbody>
+&lt;tr>
+&lt;td>&lt;strong>What it solves&lt;/strong>&lt;/td>
+&lt;td>Java desktop application that generates vectors and matrices and runs operations on them.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Status&lt;/strong>&lt;/td>
+&lt;td>Published.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>License&lt;/strong>&lt;/td>
+&lt;td>Public repository without a license file.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Code&lt;/strong>&lt;/td>
+&lt;td>&lt;a href="https://github.com/HammerDev99/ProyVMM_v4" target="_blank" rel="noopener">HammerDev99/ProyVMM_v4&lt;/a>&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Started&lt;/strong>&lt;/td>
+&lt;td>First commit: 28 October 2021.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Recognition&lt;/strong>&lt;/td>
+&lt;td>None.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Measured result&lt;/strong>&lt;/td>
+&lt;td>No public figures; code open.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Authorship&lt;/strong>&lt;/td>
+&lt;td>Personal project of the author, developed with the author&amp;rsquo;s own equipment and accounts, without any commission or instruction from any entity or office.&lt;/td>
+&lt;/tr>
+&lt;/tbody>
+&lt;/table>
+&lt;h2 id="what-it-does">What it does&lt;/h2>
+&lt;ul>
+&lt;li>Fills a vector or a matrix with randomly generated integers.&lt;/li>
+&lt;li>Offers a list of functions over the data: sums, highest value and its position, averages, sorting, and swapping rows and columns.&lt;/li>
+&lt;li>Separates the logic (&lt;code>Vector&lt;/code> and &lt;code>Matriz&lt;/code> classes) from the interface windows.&lt;/li>
+&lt;/ul>
+&lt;p>
+&lt;figure >
+&lt;div class="flex justify-center ">
+&lt;div class="w-100" >&lt;img alt="Matrix screen of the application" srcset="
+/en/project/vectores-matrices-java/pantalla-matriz_hu15054632926435523836.webp 400w,
+/en/project/vectores-matrices-java/pantalla-matriz_hu5622476909833644387.webp 760w,
+/en/project/vectores-matrices-java/pantalla-matriz_hu12038881552973065091.webp 1200w"
+src="https://portfolio.sprintjudicial.com/en/project/vectores-matrices-java/pantalla-matriz_hu15054632926435523836.webp"
+width="500"
+height="553"
+loading="lazy" data-zoomable />&lt;/div>
+&lt;/div>&lt;/figure>
+&lt;/p>
+&lt;h2 id="technologies">Technologies&lt;/h2>
+&lt;p>Java, with a NetBeans project and an Ant build.&lt;/p>
+&lt;hr>
+&lt;p>&lt;em>Personal project, published in a personal capacity. It does not represent the Judicial Branch; using it in a court office requires the corresponding institutional authorizations.&lt;/em>&lt;/p></description></item><item><title>PM10 particulate matter visualization</title><link>https://portfolio.sprintjudicial.com/en/project/visualizacion-pm10/</link><pubDate>Sat, 16 May 2020 00:00:00 +0000</pubDate><guid>https://portfolio.sprintjudicial.com/en/project/visualizacion-pm10/</guid><description>&lt;table>
+&lt;thead>
+&lt;tr>
+&lt;th>Field&lt;/th>
+&lt;th>Detail&lt;/th>
+&lt;/tr>
+&lt;/thead>
+&lt;tbody>
+&lt;tr>
+&lt;td>&lt;strong>What it solves&lt;/strong>&lt;/td>
+&lt;td>Jupyter notebook that plots the PM10 particulate matter concentration measured during 2014 in the municipality of Segovia.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Status&lt;/strong>&lt;/td>
+&lt;td>Published.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>License&lt;/strong>&lt;/td>
+&lt;td>Public repository without a license file.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Code&lt;/strong>&lt;/td>
+&lt;td>&lt;a href="https://github.com/HammerDev99/PythonDataVisualization" target="_blank" rel="noopener">HammerDev99/PythonDataVisualization&lt;/a>&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Started&lt;/strong>&lt;/td>
+&lt;td>First commit: 16 May 2020.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Recognition&lt;/strong>&lt;/td>
+&lt;td>None.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Measured result&lt;/strong>&lt;/td>
+&lt;td>No public figures; code open.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Authorship&lt;/strong>&lt;/td>
+&lt;td>Personal project of the author, developed with the author&amp;rsquo;s own equipment and accounts, without any commission or instruction from any entity or office.&lt;/td>
+&lt;/tr>
+&lt;/tbody>
+&lt;/table>
+&lt;h2 id="what-it-does">What it does&lt;/h2>
+&lt;ul>
+&lt;li>Downloads a CSV file with the measurements and loads it with pandas.&lt;/li>
+&lt;li>Plots the PM10 concentration, in micrograms per cubic meter, across the year.&lt;/li>
+&lt;li>Can be read online with nbviewer, with nothing to install.&lt;/li>
+&lt;/ul>
+&lt;h2 id="technologies">Technologies&lt;/h2>
+&lt;p>Python, Jupyter, pandas, NumPy and matplotlib.&lt;/p>
+&lt;hr>
+&lt;p>&lt;em>Personal project, published in a personal capacity. It does not represent the Judicial Branch; using it in a court office requires the corresponding institutional authorizations.&lt;/em>&lt;/p></description></item></channel></rss>

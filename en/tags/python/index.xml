@@ -1,4 +1,228 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Python | Daniel Arbeláez Álvarez</title><link>https://portfolio.sprintjudicial.com/en/tags/python/</link><atom:link href="https://portfolio.sprintjudicial.com/en/tags/python/index.xml" rel="self" type="application/rss+xml"/><description>Python</description><generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Fri, 06 Mar 2026 00:00:00 +0000</lastBuildDate><image><url>https://portfolio.sprintjudicial.com/media/icon_hu7729264130191091259.png</url><title>Python</title><link>https://portfolio.sprintjudicial.com/en/tags/python/</link></image><item><title>DisciplinaJudicialAI</title><link>https://portfolio.sprintjudicial.com/en/project/disciplina-judicial-ai/</link><pubDate>Fri, 06 Mar 2026 00:00:00 +0000</pubDate><guid>https://portfolio.sprintjudicial.com/en/project/disciplina-judicial-ai/</guid><description>&lt;table>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Python | Daniel Arbeláez Álvarez</title><link>https://portfolio.sprintjudicial.com/en/tags/python/</link><atom:link href="https://portfolio.sprintjudicial.com/en/tags/python/index.xml" rel="self" type="application/rss+xml"/><description>Python</description><generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Mon, 20 Jul 2026 00:00:00 +0000</lastBuildDate><image><url>https://portfolio.sprintjudicial.com/media/icon_hu7729264130191091259.png</url><title>Python</title><link>https://portfolio.sprintjudicial.com/en/tags/python/</link></image><item><title>Zero-Click with Darktable</title><link>https://portfolio.sprintjudicial.com/en/project/darktable-zero-click/</link><pubDate>Mon, 20 Jul 2026 00:00:00 +0000</pubDate><guid>https://portfolio.sprintjudicial.com/en/project/darktable-zero-click/</guid><description>&lt;table>
+&lt;thead>
+&lt;tr>
+&lt;th>Field&lt;/th>
+&lt;th>Detail&lt;/th>
+&lt;/tr>
+&lt;/thead>
+&lt;tbody>
+&lt;tr>
+&lt;td>&lt;strong>What it solves&lt;/strong>&lt;/td>
+&lt;td>Develops batches of photos with the Darktable engine without opening its interface, from the command line or a desktop app with live preview.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Status&lt;/strong>&lt;/td>
+&lt;td>Published.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>License&lt;/strong>&lt;/td>
+&lt;td>Public repository without a license file.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Code&lt;/strong>&lt;/td>
+&lt;td>&lt;a href="https://github.com/HammerDev99/darktable-zero-click" target="_blank" rel="noopener">HammerDev99/darktable-zero-click&lt;/a>&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Started&lt;/strong>&lt;/td>
+&lt;td>First commit: 20 July 2026.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Recognition&lt;/strong>&lt;/td>
+&lt;td>None.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Measured result&lt;/strong>&lt;/td>
+&lt;td>No public figures; code open.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Authorship&lt;/strong>&lt;/td>
+&lt;td>Personal project of the author, developed with the author&amp;rsquo;s own equipment and accounts, without any commission or instruction from any entity or office.&lt;/td>
+&lt;/tr>
+&lt;/tbody>
+&lt;/table>
+&lt;h2 id="what-it-does">What it does&lt;/h2>
+&lt;ul>
+&lt;li>Scans a folder of photos, applies the chosen look in parallel across all processor cores and delivers files ready to publish.&lt;/li>
+&lt;li>Offers eight hand-tuned scenes for water and adventure, with modules that adapt to each photo.&lt;/li>
+&lt;li>Emulates analog film stocks (Velvia, Portra, Kodachrome and others) through color lookup tables.&lt;/li>
+&lt;li>Exports to 1080×1920 by default and never upscales a photo.&lt;/li>
+&lt;li>The desktop app compares the original and the edited photo before the batch runs.&lt;/li>
+&lt;/ul>
+&lt;h2 id="technologies">Technologies&lt;/h2>
+&lt;p>Python, PySide6, darktable-cli, pytest, pytest-qt, ruff, mypy and PyInstaller.&lt;/p>
+&lt;h2 id="design-decisions">Design decisions&lt;/h2>
+&lt;p>All developing goes through &lt;code>darktable-cli&lt;/code>, the same engine as the graphical application, without a window. Each look is described as an &lt;code>.xmp&lt;/code> file that travels with the photo. The code follows a model, view and controller structure: the developing core only uses the Python standard library and the PySide6 interface lives in a separate layer. The path to &lt;code>darktable-cli&lt;/code> is located per operating system, not hard-coded.&lt;/p>
+&lt;h2 id="how-it-was-tested">How it was tested&lt;/h2>
+&lt;p>Automated tests with pytest and pytest-qt, which run headless and without the author&amp;rsquo;s photos; static checks with ruff and mypy; per-sprint audits documented in &lt;code>docs/validate&lt;/code>.&lt;/p>
+&lt;h2 id="known-limits">Known limits&lt;/h2>
+&lt;p>Requires Darktable 5.6 installed. Verified on macOS; Windows support is designed but not yet verified. The photos and the lookup-table collection are not part of the repository.&lt;/p>
+&lt;hr>
+&lt;p>&lt;em>Personal project, published in a personal capacity. It does not represent the Judicial Branch; using it in a court office requires the corresponding institutional authorizations.&lt;/em>&lt;/p></description></item><item><title>Data cleaning and visualization with OpenRefine</title><link>https://portfolio.sprintjudicial.com/en/project/limpieza-visualizacion-datos/</link><pubDate>Thu, 14 May 2026 00:00:00 +0000</pubDate><guid>https://portfolio.sprintjudicial.com/en/project/limpieza-visualizacion-datos/</guid><description>&lt;table>
+&lt;thead>
+&lt;tr>
+&lt;th>Field&lt;/th>
+&lt;th>Detail&lt;/th>
+&lt;/tr>
+&lt;/thead>
+&lt;tbody>
+&lt;tr>
+&lt;td>&lt;strong>What it solves&lt;/strong>&lt;/td>
+&lt;td>Two data-cleaning workflows with OpenRefine and their visualization: one in Power BI and one in Python.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Status&lt;/strong>&lt;/td>
+&lt;td>Published (academic work).&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>License&lt;/strong>&lt;/td>
+&lt;td>Public repository without a license file.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Code&lt;/strong>&lt;/td>
+&lt;td>&lt;a href="https://github.com/HammerDev99/data_refine" target="_blank" rel="noopener">HammerDev99/data_refine&lt;/a>&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Started&lt;/strong>&lt;/td>
+&lt;td>First commit: 14 May 2026.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Recognition&lt;/strong>&lt;/td>
+&lt;td>None.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Measured result&lt;/strong>&lt;/td>
+&lt;td>No public figures on use; deliverables open in the repository.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Authorship&lt;/strong>&lt;/td>
+&lt;td>Coursework by the author, developed with the author&amp;rsquo;s own equipment and accounts, without any commission or instruction from any entity or office.&lt;/td>
+&lt;/tr>
+&lt;/tbody>
+&lt;/table>
+&lt;h2 id="what-it-does">What it does&lt;/h2>
+&lt;ul>
+&lt;li>Activity I: cleans a sales dataset of 18,000 records with 100 transformations in OpenRefine; fingerprint clustering reduces 227 variants of one category to 30 values.&lt;/li>
+&lt;li>Presents those sales in a Power BI dashboard with five visualizations, three DAX measures and a calendar table.&lt;/li>
+&lt;li>Activity II: cleans two cause-of-death datasets separately (Our World in Data and Kaggle / IHME GBD) and joins them with the World Bank classification of economies.&lt;/li>
+&lt;li>Generates six visualizations with a Python script.&lt;/li>
+&lt;/ul>
+&lt;h2 id="technologies">Technologies&lt;/h2>
+&lt;p>OpenRefine, GREL, Power BI, DAX, Python, pandas and plotly.&lt;/p>
+&lt;h2 id="known-limits">Known limits&lt;/h2>
+&lt;p>The README marks Activity II as in progress. The datasets belong to third parties and keep their own terms of use.&lt;/p>
+&lt;hr>
+&lt;p>&lt;em>Personal project, published in a personal capacity. It does not represent the Judicial Branch; using it in a court office requires the corresponding institutional authorizations.&lt;/em>&lt;/p></description></item><item><title>Microsoft Project schedule generated from CSV</title><link>https://portfolio.sprintjudicial.com/en/project/cronograma-ms-project/</link><pubDate>Sat, 18 Apr 2026 00:00:00 +0000</pubDate><guid>https://portfolio.sprintjudicial.com/en/project/cronograma-ms-project/</guid><description>&lt;table>
+&lt;thead>
+&lt;tr>
+&lt;th>Field&lt;/th>
+&lt;th>Detail&lt;/th>
+&lt;/tr>
+&lt;/thead>
+&lt;tbody>
+&lt;tr>
+&lt;td>&lt;strong>What it solves&lt;/strong>&lt;/td>
+&lt;td>Generates native Microsoft Project XML from CSV files of tasks, resources, assignments and holidays.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Status&lt;/strong>&lt;/td>
+&lt;td>Published (academic work).&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>License&lt;/strong>&lt;/td>
+&lt;td>Public repository without a license file.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Code&lt;/strong>&lt;/td>
+&lt;td>&lt;a href="https://github.com/HammerDev99/GenIA-Mss-Project" target="_blank" rel="noopener">HammerDev99/GenIA-Mss-Project&lt;/a>&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Started&lt;/strong>&lt;/td>
+&lt;td>First commit: 18 April 2026.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Recognition&lt;/strong>&lt;/td>
+&lt;td>None.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Measured result&lt;/strong>&lt;/td>
+&lt;td>No public figures; code open.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Authorship&lt;/strong>&lt;/td>
+&lt;td>Coursework by the author, developed with the author&amp;rsquo;s own equipment and accounts, without any commission or instruction from any entity or office. One commit in the history was generated by an AI coding assistant.&lt;/td>
+&lt;/tr>
+&lt;/tbody>
+&lt;/table>
+&lt;h2 id="what-it-does">What it does&lt;/h2>
+&lt;ul>
+&lt;li>Takes four human-readable CSV files as the single source of schedule data.&lt;/li>
+&lt;li>Writes XML that Microsoft Project opens directly, with the task structure, the Colombian working calendar, resources and assignments.&lt;/li>
+&lt;li>Includes a script that validates consistency between the CSV files and the XML with seven checks.&lt;/li>
+&lt;li>Documents the fallback route: importing the same CSV files with Microsoft Project&amp;rsquo;s Excel wizard.&lt;/li>
+&lt;/ul>
+&lt;h2 id="technologies">Technologies&lt;/h2>
+&lt;p>Python and the Microsoft Project XML format.&lt;/p>
+&lt;h2 id="known-limits">Known limits&lt;/h2>
+&lt;p>The schedule corresponds to a class laboratory case. The baseline and later steps are done by hand in Microsoft Project.&lt;/p>
+&lt;hr>
+&lt;p>&lt;em>Personal project, published in a personal capacity. It does not represent the Judicial Branch; using it in a court office requires the corresponding institutional authorizations.&lt;/em>&lt;/p></description></item><item><title>FocusCoach DISC</title><link>https://portfolio.sprintjudicial.com/en/project/focuscoach/</link><pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate><guid>https://portfolio.sprintjudicial.com/en/project/focuscoach/</guid><description>&lt;table>
+&lt;thead>
+&lt;tr>
+&lt;th>Field&lt;/th>
+&lt;th>Detail&lt;/th>
+&lt;/tr>
+&lt;/thead>
+&lt;tbody>
+&lt;tr>
+&lt;td>&lt;strong>What it solves&lt;/strong>&lt;/td>
+&lt;td>Conversational assistant that adapts productivity and communication strategies to each person&amp;rsquo;s DISC profile.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Status&lt;/strong>&lt;/td>
+&lt;td>Published, with a public demo.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>License&lt;/strong>&lt;/td>
+&lt;td>Public repository without a license file.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Code&lt;/strong>&lt;/td>
+&lt;td>&lt;a href="https://github.com/HammerDev99/FocusCoach" target="_blank" rel="noopener">HammerDev99/FocusCoach&lt;/a>&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Demo&lt;/strong>&lt;/td>
+&lt;td>&lt;a href="https://focuscoach.streamlit.app" target="_blank" rel="noopener">focuscoach.streamlit.app&lt;/a>. The demo uses third-party AI services. Do not enter personal data or information from real cases.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Started&lt;/strong>&lt;/td>
+&lt;td>First commit: 2 April 2026.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Recognition&lt;/strong>&lt;/td>
+&lt;td>None.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Measured result&lt;/strong>&lt;/td>
+&lt;td>No public figures; code and demo open.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Authorship&lt;/strong>&lt;/td>
+&lt;td>Personal project of the author, developed with the author&amp;rsquo;s own equipment and accounts, without any commission or instruction from any entity or office.&lt;/td>
+&lt;/tr>
+&lt;/tbody>
+&lt;/table>
+&lt;h2 id="what-it-does">What it does&lt;/h2>
+&lt;ul>
+&lt;li>Helps people understand their own DISC profile (Dominant, Influential, Steady, Conscientious).&lt;/li>
+&lt;li>Suggests productivity strategies for that profile and guidance for communicating with people of other profiles.&lt;/li>
+&lt;li>Keeps ideas in a parking lot to protect focus and supports finishing projects with a sprint-based framework.&lt;/li>
+&lt;/ul>
+&lt;h2 id="technologies">Technologies&lt;/h2>
+&lt;p>Python, Streamlit, the OpenAI Responses API and, optionally, Mistral AI OCR.&lt;/p>
+&lt;h2 id="known-limits">Known limits&lt;/h2>
+&lt;p>The demo uses third-party AI services, so personal data should not be entered. The repository does not publish an evaluation of answer quality.&lt;/p>
+&lt;hr>
+&lt;p>&lt;em>Personal project, published in a personal capacity. It does not represent the Judicial Branch; using it in a court office requires the corresponding institutional authorizations.&lt;/em>&lt;/p></description></item><item><title>DisciplinaJudicialAI</title><link>https://portfolio.sprintjudicial.com/en/project/disciplina-judicial-ai/</link><pubDate>Fri, 06 Mar 2026 00:00:00 +0000</pubDate><guid>https://portfolio.sprintjudicial.com/en/project/disciplina-judicial-ai/</guid><description>&lt;table>
 &lt;thead>
 &lt;tr>
 &lt;th>Field&lt;/th>
@@ -283,6 +507,60 @@
 &lt;h2 id="technologies">Technologies&lt;/h2>
 &lt;p>Python, Streamlit, Docker, Caddy and systemd.&lt;/p>
 &lt;hr>
+&lt;p>&lt;em>Personal free-software tool, published in a personal capacity. It does not represent the Judicial Branch; using it in a court office requires the corresponding institutional authorizations.&lt;/em>&lt;/p></description></item><item><title>Spotify top tracks by genre</title><link>https://portfolio.sprintjudicial.com/en/project/spotify-top-por-genero/</link><pubDate>Thu, 15 Dec 2022 00:00:00 +0000</pubDate><guid>https://portfolio.sprintjudicial.com/en/project/spotify-top-por-genero/</guid><description>&lt;table>
+&lt;thead>
+&lt;tr>
+&lt;th>Field&lt;/th>
+&lt;th>Detail&lt;/th>
+&lt;/tr>
+&lt;/thead>
+&lt;tbody>
+&lt;tr>
+&lt;td>&lt;strong>What it solves&lt;/strong>&lt;/td>
+&lt;td>Queries a Colombian top-tracks playlist through the Spotify API and saves one CSV file per music genre.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Status&lt;/strong>&lt;/td>
+&lt;td>Published.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>License&lt;/strong>&lt;/td>
+&lt;td>MIT, &amp;ldquo;Copyright (c) 2022 Daniel Arbeláez&amp;rdquo;.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Code&lt;/strong>&lt;/td>
+&lt;td>&lt;a href="https://github.com/HammerDev99/get-info-spotify-api" target="_blank" rel="noopener">HammerDev99/get-info-spotify-api&lt;/a>&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Started&lt;/strong>&lt;/td>
+&lt;td>First commit: 15 December 2022.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Recognition&lt;/strong>&lt;/td>
+&lt;td>None.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Measured result&lt;/strong>&lt;/td>
+&lt;td>No public figures; code open.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Authorship&lt;/strong>&lt;/td>
+&lt;td>Coursework by the author, developed with the author&amp;rsquo;s own equipment and accounts, without any commission or instruction from any entity or office.&lt;/td>
+&lt;/tr>
+&lt;/tbody>
+&lt;/table>
+&lt;h2 id="what-it-does">What it does&lt;/h2>
+&lt;ul>
+&lt;li>Authenticates with app credentials and reads the tracks of a playlist.&lt;/li>
+&lt;li>Takes the genre from each track&amp;rsquo;s artist, because the API does not assign genres to tracks.&lt;/li>
+&lt;li>Groups the result with pandas and writes one CSV per genre.&lt;/li>
+&lt;li>The README recounts the difficulties found and the lessons learned.&lt;/li>
+&lt;/ul>
+&lt;h2 id="technologies">Technologies&lt;/h2>
+&lt;p>Python, Spotipy and pandas.&lt;/p>
+&lt;h2 id="known-limits">Known limits&lt;/h2>
+&lt;p>Each track is classified by its artist&amp;rsquo;s first genre. Running it requires your own Spotify API credentials.&lt;/p>
+&lt;hr>
 &lt;p>&lt;em>Personal free-software tool, published in a personal capacity. It does not represent the Judicial Branch; using it in a court office requires the corresponding institutional authorizations.&lt;/em>&lt;/p></description></item><item><title>AgilEx (formerly GestionExpedienteElectronico)</title><link>https://portfolio.sprintjudicial.com/en/project/gestion-expediente-electronico/</link><pubDate>Wed, 05 Jan 2022 00:00:00 +0000</pubDate><guid>https://portfolio.sprintjudicial.com/en/project/gestion-expediente-electronico/</guid><description>&lt;table>
 &lt;thead>
 &lt;tr>
@@ -345,4 +623,55 @@
 &lt;h2 id="known-limits">Known limits&lt;/h2>
 &lt;p>Windows only; relies on the folder following the expected structure; does not validate document content or detect duplicates; page counts depend on PDF integrity.&lt;/p>
 &lt;hr>
-&lt;p>&lt;em>Personal free-software tool, published in a personal capacity. It does not represent the Judicial Branch; using it in a court office requires the corresponding institutional authorizations.&lt;/em>&lt;/p></description></item></channel></rss>
+&lt;p>&lt;em>Personal free-software tool, published in a personal capacity. It does not represent the Judicial Branch; using it in a court office requires the corresponding institutional authorizations.&lt;/em>&lt;/p></description></item><item><title>PM10 particulate matter visualization</title><link>https://portfolio.sprintjudicial.com/en/project/visualizacion-pm10/</link><pubDate>Sat, 16 May 2020 00:00:00 +0000</pubDate><guid>https://portfolio.sprintjudicial.com/en/project/visualizacion-pm10/</guid><description>&lt;table>
+&lt;thead>
+&lt;tr>
+&lt;th>Field&lt;/th>
+&lt;th>Detail&lt;/th>
+&lt;/tr>
+&lt;/thead>
+&lt;tbody>
+&lt;tr>
+&lt;td>&lt;strong>What it solves&lt;/strong>&lt;/td>
+&lt;td>Jupyter notebook that plots the PM10 particulate matter concentration measured during 2014 in the municipality of Segovia.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Status&lt;/strong>&lt;/td>
+&lt;td>Published.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>License&lt;/strong>&lt;/td>
+&lt;td>Public repository without a license file.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Code&lt;/strong>&lt;/td>
+&lt;td>&lt;a href="https://github.com/HammerDev99/PythonDataVisualization" target="_blank" rel="noopener">HammerDev99/PythonDataVisualization&lt;/a>&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Started&lt;/strong>&lt;/td>
+&lt;td>First commit: 16 May 2020.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Recognition&lt;/strong>&lt;/td>
+&lt;td>None.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Measured result&lt;/strong>&lt;/td>
+&lt;td>No public figures; code open.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Authorship&lt;/strong>&lt;/td>
+&lt;td>Personal project of the author, developed with the author&amp;rsquo;s own equipment and accounts, without any commission or instruction from any entity or office.&lt;/td>
+&lt;/tr>
+&lt;/tbody>
+&lt;/table>
+&lt;h2 id="what-it-does">What it does&lt;/h2>
+&lt;ul>
+&lt;li>Downloads a CSV file with the measurements and loads it with pandas.&lt;/li>
+&lt;li>Plots the PM10 concentration, in micrograms per cubic meter, across the year.&lt;/li>
+&lt;li>Can be read online with nbviewer, with nothing to install.&lt;/li>
+&lt;/ul>
+&lt;h2 id="technologies">Technologies&lt;/h2>
+&lt;p>Python, Jupyter, pandas, NumPy and matplotlib.&lt;/p>
+&lt;hr>
+&lt;p>&lt;em>Personal project, published in a personal capacity. It does not represent the Judicial Branch; using it in a court office requires the corresponding institutional authorizations.&lt;/em>&lt;/p></description></item></channel></rss>

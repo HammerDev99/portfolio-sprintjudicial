@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Jupyter | Daniel Arbeláez Álvarez</title><link>https://portfolio.sprintjudicial.com/tags/jupyter/</link><atom:link href="https://portfolio.sprintjudicial.com/tags/jupyter/index.xml" rel="self" type="application/rss+xml"/><description>Jupyter</description><generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>es</language><lastBuildDate>Sat, 16 May 2020 00:00:00 +0000</lastBuildDate><image><url>https://portfolio.sprintjudicial.com/media/icon_hu7729264130191091259.png</url><title>Jupyter</title><link>https://portfolio.sprintjudicial.com/tags/jupyter/</link></image><item><title>Visualización de material particulado PM10</title><link>https://portfolio.sprintjudicial.com/project/visualizacion-pm10/</link><pubDate>Sat, 16 May 2020 00:00:00 +0000</pubDate><guid>https://portfolio.sprintjudicial.com/project/visualizacion-pm10/</guid><description>&lt;table>
+&lt;thead>
+&lt;tr>
+&lt;th>Campo&lt;/th>
+&lt;th>Detalle&lt;/th>
+&lt;/tr>
+&lt;/thead>
+&lt;tbody>
+&lt;tr>
+&lt;td>&lt;strong>Qué resuelve&lt;/strong>&lt;/td>
+&lt;td>Cuaderno de Jupyter que grafica la concentración de material particulado PM10 medida durante 2014 en el municipio de Segovia.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Estado&lt;/strong>&lt;/td>
+&lt;td>Publicado.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Licencia&lt;/strong>&lt;/td>
+&lt;td>Repositorio público sin archivo de licencia.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Código&lt;/strong>&lt;/td>
+&lt;td>&lt;a href="https://github.com/HammerDev99/PythonDataVisualization" target="_blank" rel="noopener">HammerDev99/PythonDataVisualization&lt;/a>&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Inicio&lt;/strong>&lt;/td>
+&lt;td>Primer commit: 16/05/2020.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Reconocimientos&lt;/strong>&lt;/td>
+&lt;td>Ninguno.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Resultado medido&lt;/strong>&lt;/td>
+&lt;td>Sin cifras públicas; código abierto.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;strong>Autoría&lt;/strong>&lt;/td>
+&lt;td>Proyecto personal del autor, desarrollado con equipo y cuentas propias, sin encargo ni instrucción de ninguna entidad o dependencia.&lt;/td>
+&lt;/tr>
+&lt;/tbody>
+&lt;/table>
+&lt;h2 id="qué-hace">Qué hace&lt;/h2>
+&lt;ul>
+&lt;li>Descarga un archivo CSV con las mediciones y lo carga con pandas.&lt;/li>
+&lt;li>Grafica la concentración de PM10, en microgramos por metro cúbico, a lo largo del año.&lt;/li>
+&lt;li>Se puede leer en línea con nbviewer, sin instalar nada.&lt;/li>
+&lt;/ul>
+&lt;h2 id="tecnologías">Tecnologías&lt;/h2>
+&lt;p>Python, Jupyter, pandas, NumPy y matplotlib.&lt;/p>
+&lt;hr>
+&lt;p>&lt;em>Proyecto personal, publicado a título personal. No representa a la Rama Judicial; su uso en un despacho requiere las autorizaciones institucionales que correspondan.&lt;/em>&lt;/p></description></item></channel></rss>
